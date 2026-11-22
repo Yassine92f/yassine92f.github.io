@@ -28,19 +28,6 @@
   --wash-b: rgba(157, 176, 138, .07); --wash-b0: rgba(157, 176, 138, 0);
 }
 
-/* Sans JavaScript, on suit quand même le réglage du système. */
-@media (prefers-color-scheme: dark) {
-  :root:not(.t-light) {
-    color-scheme: dark;
-    --bg: #1F1A15; --paper: #28221C; --ivoryp: #F4EFE6; --ink: #F4EFE6; --ink2: #C9BFB1;
-    --accent: #D06438; --moss: #9DB08A; --rule: rgba(244, 239, 230, .14);
-    --glass: rgba(40, 34, 28, .72); --btn-bg: #F4EFE6; --btn-fg: #1F1A15; --btn2-bg: #28221C;
-    --shade: rgba(0, 0, 0, .55); --block: #28221C;
-    --wash-a: rgba(208, 100, 56, .18); --wash-a0: rgba(208, 100, 56, 0);
-    --wash-b: rgba(157, 176, 138, .07); --wash-b0: rgba(157, 176, 138, 0);
-  }
-}
-
 /* Base ----------------------------------------------------------------- */
 
 *, *::before, *::after { box-sizing: border-box; }

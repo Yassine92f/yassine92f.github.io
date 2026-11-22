@@ -23,7 +23,7 @@
 (function () {
   var t;
   try { t = localStorage.getItem('theme'); } catch (e) {}
-  if (t !== 'dark' && t !== 'light') t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  if (t !== 'dark') t = 'light';
   document.documentElement.classList.add('t-' + t);
   if (t === 'dark') document.querySelector('meta[name="theme-color"]').content = '#1F1A15';
 })();
