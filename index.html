@@ -1,0 +1,386 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yassine Fathi · Développeur full-stack et DevOps</title>
+<meta name="description" content="Je développe des applications web et mobile, et je les maintiens en production. Projets : MYAMANA, MyAmana Pay, Hafidh et Mimir.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Yassine Fathi · Développeur full-stack et DevOps">
+<meta property="og:description" content="Je développe des applications web et mobile, et je les maintiens en production.">
+<meta property="og:url" content="https://yassine92f.github.io/">
+<meta property="og:image" content="https://yassine92f.github.io/og.jpg">
+<link rel="canonical" href="https://yassine92f.github.io/">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#F4EFE6">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="fonts/inter-variable.woff2" as="font" type="font/woff2" crossorigin>
+<script>
+(function () {
+  var t;
+  try { t = localStorage.getItem('theme'); } catch (e) {}
+  if (t !== 'dark' && t !== 'light') t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  document.documentElement.classList.add('t-' + t);
+  if (t === 'dark') document.querySelector('meta[name="theme-color"]').content = '#1F1A15';
+})();
+</script>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+<nav class="nav" aria-label="Navigation principale">
+<a class="nav-name" href="#top">Yassine Fathi</a>
+<div class="nav-right">
+<a href="#projets">Projets</a>
+<a href="#contact">Contact</a>
+<button class="theme-btn" id="theme-toggle" type="button" aria-label="Changer de thème">
+<svg aria-hidden="true" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="10" cy="10" r="7.2"></circle><path d="M10 2.8a7.2 7.2 0 0 1 0 14.4z" fill="currentColor"></path></svg>
+</button>
+</div>
+</nav>
+</header>
+
+<main>
+
+<section id="top" class="hero wash">
+<div class="hero-text">
+<p class="lbl">Yassine Fathi · Portfolio</p>
+<h1>Développeur full-stack <em>et DevOps.</em></h1>
+<p class="hero-sub">Je développe des applications web et mobile, et je les maintiens en production.</p>
+<div class="hero-cta">
+<a class="btn btn-primary" href="#projets">Voir les projets</a>
+<a class="btn btn2" href="mailto:yassine.fathi.pro@gmail.com">Me contacter</a>
+</div>
+<p class="meta-line">Web <i aria-hidden="true">·</i> iOS <i aria-hidden="true">·</i> Android <i aria-hidden="true">·</i> Infrastructure</p>
+</div>
+<div class="hero-phones">
+<div class="hero-phone hero-phone--l">
+<div class="phone">
+<img class="shot" src="images/pay-presentez-carte.webp" alt="MyAmana Pay, écran Présentez la carte" width="720" height="1565">
+<span class="island" aria-hidden="true"></span>
+</div>
+</div>
+<div class="hero-phone">
+<div class="phone">
+<img class="shot" src="images/hafidh-citations.webp" alt="Hafidh : un verset et sa traduction dans le fil de citations" width="720" height="1565" fetchpriority="high">
+<span class="island" aria-hidden="true"></span>
+</div>
+</div>
+<div class="hero-phone hero-phone--r">
+<div class="phone">
+<img class="shot" src="images/myamana-don-mobile-montant.webp" alt="Formulaire de don sur téléphone, étape 1 : choix du montant" width="720" height="1558">
+<span class="island" aria-hidden="true"></span>
+</div>
+</div>
+</div>
+</section>
+
+<div id="projets">
+
+<section id="myamana" class="project" aria-labelledby="myamana-title">
+<div class="project-inner">
+<div class="project-head">
+<p class="lbl"><b>01</b> · Plateforme web</p>
+<h2 id="myamana-title">MYAMANA</h2>
+<p>Une plateforme SaaS de collecte de dons pour les associations : un formulaire de don public et un back-office pour gérer les campagnes, les dons et les donateurs.</p>
+</div>
+
+<dl class="stats">
+<div><dt>associations actives</dt><dd><span class="pre">+</span><span data-count="20">20</span></dd></div>
+<div><dt>de dons collectés depuis 2022</dt><dd><span class="pre">+</span><span data-count="7">7</span><span class="suf">M€</span></dd></div>
+<div><dt>paiements traités</dt><dd><span class="pre">+</span><span data-count="475000">475&nbsp;000</span></dd></div>
+</dl>
+
+<figure class="fig fig--web">
+<div class="web"><div class="bar" aria-hidden="true"><i></i><i></i><i></i></div><img src="images/myamana-bo-creation-campagne.webp" alt="Back-office MYAMANA : création d’une campagne, avec l’aperçu du formulaire de don à droite" width="2208" height="1380" loading="lazy" decoding="async"></div>
+<figcaption class="cap"><b>Création de campagne</b> · Le formulaire se remplit à gauche, l’aperçu de la page de don se met à jour à droite.</figcaption>
+</figure>
+
+<div class="duo">
+<figure class="fig fig--web">
+<div class="web"><div class="bar" aria-hidden="true"><i></i><i></i><i></i></div><img src="images/myamana-bo-tableau-dons.webp" alt="Back-office MYAMANA : tableau des dons, avec la courbe de collecte depuis le 1er janvier" width="1400" height="875" loading="lazy" decoding="async"></div>
+<figcaption class="cap"><b>Dons</b> · La collecte de l’année en courbe, et le détail par année.</figcaption>
+</figure>
+<figure class="fig fig--web">
+<div class="web"><div class="bar" aria-hidden="true"><i></i><i></i><i></i></div><img src="images/myamana-bo-donateurs.webp" alt="Back-office MYAMANA : tableau des donateurs" width="1200" height="750" loading="lazy" decoding="async"></div>
+<figcaption class="cap"><b>Donateurs</b> · Tous les donateurs de l’association, avec recherche, total des dons et export CSV.</figcaption>
+</figure>
+</div>
+
+<figure class="fig card donor">
+<figcaption class="cap"><b>Côté donateur</b> · Le formulaire de don sur téléphone : le montant, puis les coordonnées.</figcaption>
+<div class="donor-phones">
+<div class="phone">
+<img class="shot" src="images/myamana-don-mobile-montant.webp" alt="Formulaire de don sur téléphone, étape 1 : choix du montant" width="720" height="1558" loading="lazy" decoding="async">
+<span class="island" aria-hidden="true"></span>
+</div>
+<div class="phone">
+<img class="shot" src="images/myamana-don-mobile-infos.webp" alt="Formulaire de don sur téléphone, étape 2 : coordonnées du donateur" width="720" height="1558" loading="lazy" decoding="async">
+<span class="island" aria-hidden="true"></span>
+</div>
+</div>
+</figure>
+
+<div class="specs">
+<div class="specs-col">
+<h3 class="lbl">Fonctionnalités</h3>
+<ul class="list">
+<li>Formulaire de don public, espace donateur, espace bénévole et back-office</li>
+<li>Paiements ponctuels et abonnements mensuels</li>
+<li>Gestion des campagnes, des donateurs et des reçus fiscaux</li>
+</ul>
+</div>
+<div class="specs-col">
+<h3 class="lbl">Technique</h3>
+<dl class="meta">
+<dt>Rôle</dt><dd>L’un des développeurs principaux, côté code et côté infrastructure</dd>
+<dt>Infra</dt><dd>Docker, Nginx, certificats automatiques, supervision avec Grafana et Loki</dd>
+<dt>Déploiement</dt><dd>Automatique à chaque fusion, avec retour à la version précédente en cas d’échec</dd>
+<dt>Stack</dt><dd>Angular · TypeScript · Tailwind · Node.js · MySQL · Stripe · Docker</dd>
+<dt>Statut</dt><dd><span class="status"><span>En production</span></span></dd>
+</dl>
+</div>
+</div>
+</div>
+</section>
+
+<section id="myamana-pay" class="project" aria-labelledby="pay-title">
+<div class="project-inner">
+<div class="project-head">
+<p class="lbl"><b>02</b> · Application mobile</p>
+<h2 id="pay-title">MyAmana <em>Pay</em></h2>
+<p>Une application pour encaisser des dons par carte sans contact, avec Tap to Pay sur iPhone et Android. Elle est destinée aux bénévoles des associations.</p>
+</div>
+
+<div class="row pay" role="region" aria-label="Captures de MyAmana Pay, défilement horizontal" tabindex="0">
+<div class="pay-steps card">
+<figure class="fig">
+<span class="lbl" aria-hidden="true"><b class="num">1</b></span>
+<div class="phone">
+<img class="shot" src="images/pay-encaisser.webp" alt="MyAmana Pay, écran Encaisser : choix de la campagne et saisie du montant, 25 €" width="720" height="1565" loading="lazy" decoding="async">
+<span class="island" aria-hidden="true"></span>
+</div>
+<figcaption class="cap">Le bénévole choisit la campagne et tape le montant.</figcaption>
+</figure>
+<figure class="fig">
+<span class="lbl" aria-hidden="true"><b class="num">2</b></span>
+<div class="phone">
+<img class="shot" src="images/pay-presentez-carte.webp" alt="MyAmana Pay, écran Présentez la carte" width="720" height="1565" loading="lazy" decoding="async">
+<span class="island" aria-hidden="true"></span>
+</div>
+<figcaption class="cap">Le donateur présente sa carte devant le téléphone.</figcaption>
+</figure>
+<figure class="fig">
+<span class="lbl" aria-hidden="true"><b class="num">3</b></span>
+<div class="phone">
+<img class="shot" src="images/pay-paiement-reussi.webp" alt="MyAmana Pay, écran Merci pour ce don, avec le QR code du reçu fiscal" width="720" height="1565" loading="lazy" decoding="async">
+<span class="island" aria-hidden="true"></span>
+</div>
+<figcaption class="cap">Il scanne le QR code pour recevoir son reçu fiscal.</figcaption>
+</figure>
+</div>
+<figure class="fig">
+<span class="lbl">Historique</span>
+<div class="phone">
+<img class="shot" src="images/pay-mes-dons.webp" alt="MyAmana Pay, écran Mes dons : les dons encaissés dans la journée" width="720" height="1565" loading="lazy" decoding="async">
+<span class="island" aria-hidden="true"></span>
+</div>
+<figcaption class="cap">Les dons encaissés dans la journée.</figcaption>
+</figure>
+<figure class="fig pay-dark">
+<span class="lbl">Mode sombre</span>
+<div class="phone">
+<img class="shot" src="images/pay-encaisser-sombre.webp" alt="MyAmana Pay, écran Encaisser en mode sombre" width="720" height="1565" loading="lazy" decoding="async">
+<span class="island" aria-hidden="true"></span>
+</div>
+<figcaption class="cap">Le même écran, en mode sombre.</figcaption>
+</figure>
+</div>
+
+<div class="specs">
+<div class="specs-col">
+<h3 class="lbl">Fonctionnalités</h3>
+<ul class="list">
+<li>Paiement sans contact par Tap to Pay</li>
+<li>Don par QR code</li>
+<li>Reçu fiscal envoyé sur place</li>
+<li>Suivi des dons du jour par campagne</li>
+<li>Gestion de l’équipe avec des rôles</li>
+<li>Mode démo utilisable sans compte</li>
+</ul>
+</div>
+<div class="specs-col">
+<h3 class="lbl">Technique</h3>
+<dl class="meta">
+<dt>Rôle</dt><dd>Développeur principal</dd>
+<dt>Fiabilité</dt><dd>Si un paiement échoue, il peut être relancé sans que le donateur soit débité deux fois.</dd>
+<dt>Stack</dt><dd>React Native · Expo · TypeScript · Stripe Terminal</dd>
+<dt>Statut</dt><dd><span class="status"><span>En production sur Google Play, en attente de validation sur l’App Store</span></span></dd>
+</dl>
+</div>
+</div>
+</div>
+</section>
+
+<section id="hafidh" class="project" aria-labelledby="hafidh-title">
+<div class="project-inner">
+<div class="project-head">
+<p class="lbl"><b>03</b> · Application iOS et Android</p>
+<h2 id="hafidh-title">Hafidh</h2>
+<p>Une application pour lire et mémoriser le Coran. Projet personnel, conçu, développé et publié seul.</p>
+</div>
+
+<div class="themes">
+<figure class="fig themes-ivory">
+<span class="lbl"><span class="d-only">Thème </span>ivoire</span>
+<div class="themes-phones">
+<div class="phone">
+<img class="shot" src="images/hafidh-mushaf.webp" alt="Hafidh : une page du mushaf" width="720" height="1565" loading="lazy" decoding="async">
+<span class="island" aria-hidden="true"></span>
+</div>
+<div class="phone d-only">
+<img class="shot" src="images/hafidh-fiche-verset.webp" alt="Hafidh : fiche d’un verset avec sa traduction" width="720" height="1565" loading="lazy" decoding="async">
+<span class="island" aria-hidden="true"></span>
+</div>
+</div>
+<figcaption class="cap d-only">Le mushaf et la fiche d’un verset, avec sa traduction.</figcaption>
+</figure>
+<figure class="fig themes-ink">
+<span class="lbl"><span class="d-only">Thème </span>encre</span>
+<div class="themes-phones">
+<div class="phone">
+<img class="shot" src="images/hafidh-encre-mushaf.webp" alt="Hafidh en thème encre : une page du mushaf" width="720" height="1565" loading="lazy" decoding="async">
+<span class="island" aria-hidden="true"></span>
+</div>
+<div class="phone d-only">
+<img class="shot" src="images/hafidh-encre-fiche-verset.webp" alt="Hafidh en thème encre : fiche d’un verset" width="720" height="1565" loading="lazy" decoding="async">
+<span class="island" aria-hidden="true"></span>
+</div>
+</div>
+<figcaption class="cap d-only">Les mêmes écrans, en thème encre.</figcaption>
+</figure>
+</div>
+<p class="cap themes-cap m-only">Le mushaf page par page, en thème ivoire et en thème encre.</p>
+
+<div class="trio">
+<div class="row trio-phones" role="region" aria-label="Autres captures de Hafidh, défilement horizontal" tabindex="0">
+<figure class="fig">
+<div class="phone">
+<img class="shot" src="images/hafidh-mot-du-jour.webp" alt="Hafidh : le mot du jour en vocabulaire" width="720" height="1565" loading="lazy" decoding="async">
+<span class="island" aria-hidden="true"></span>
+</div>
+<figcaption class="cap">Le mot du jour.</figcaption>
+</figure>
+<figure class="fig">
+<div class="phone">
+<img class="shot" src="images/hafidh-quiz.webp" alt="Hafidh : question d’un quiz, quel est le verset suivant" width="720" height="1565" loading="lazy" decoding="async">
+<span class="island" aria-hidden="true"></span>
+</div>
+<figcaption class="cap">Un quiz de mémorisation.</figcaption>
+</figure>
+</div>
+<figure class="fig widgets">
+<img src="images/hafidh-widgets-ecran-verrouille.webp" alt="Écran verrouillé : widget Citation du jour et widgets du nom d’Allah du jour" width="1000" height="1071" loading="lazy" decoding="async">
+<figcaption class="cap">Les widgets sur l’écran verrouillé.</figcaption>
+</figure>
+</div>
+
+<div class="specs">
+<div class="specs-col">
+<h3 class="lbl">Fonctionnalités</h3>
+<ul class="list">
+<li>Mushaf page par page</li>
+<li>Récitation audio verset par verset, avec écoute hors ligne</li>
+<li>Quiz de mémorisation, révision espacée et vocabulaire arabe</li>
+<li>Widgets et Live Activity développés en Swift natif, à côté de l’application React Native</li>
+<li>Abonnement intégré, interface en français et en anglais, plusieurs thèmes</li>
+</ul>
+</div>
+<div class="specs-col">
+<h3 class="lbl">Technique</h3>
+<dl class="meta">
+<dt>Rôle</dt><dd>Seul, de la conception à la publication</dd>
+<dt>Stack</dt><dd>React Native · Expo · TypeScript · Swift (WidgetKit)</dd>
+<dt>Statut</dt><dd><span class="status"><span>En production sur l’<a href="https://apps.apple.com/app/id6771094682">App Store</a> et sur <a href="https://play.google.com/store/apps/details?id=com.Hafidh">Google Play</a></span></span></dd>
+<dt>Chiffres</dt><dd>+700 téléchargements sur l’App Store</dd>
+</dl>
+</div>
+</div>
+</div>
+</section>
+
+<section id="mimir" class="project" aria-labelledby="mimir-title">
+<div class="project-inner">
+<div class="project-head">
+<p class="lbl"><b>04</b> · Outil interne d’entreprise</p>
+<h2 id="mimir-title">Mimir</h2>
+<p>Une application web qui analyse les capacités radio des téléphones et objets connectés, de la 2G à la 5G SA. Elle lit les traces réseau exportées de Wireshark et en extrait automatiquement ce que chaque appareil sait faire.</p>
+</div>
+
+<ol class="steps">
+<li><b>Étape 1</b><strong>On dépose la trace</strong><span>La trace réseau exportée de Wireshark, par glisser-déposer.</span></li>
+<li><b>Étape 2</b><strong>Mimir l’analyse</strong><span>Fonctionnalités, bandes de fréquences et combinaisons de porteuses, technologie par technologie.</span></li>
+<li><b>Étape 3</b><strong>On suit le parc</strong><span>Indicateurs mensuels, avec export PowerPoint et Excel.</span></li>
+</ol>
+
+<figure class="fig fig--web">
+<div class="web"><div class="bar" aria-hidden="true"><i></i><i></i><i></i></div><img src="images/mimir-fiche-combis-5g.webp" alt="Mimir : fiche d’un téléphone, onglet des combinaisons de porteuses 5G NSA extraites de la trace réseau" width="2208" height="1380" loading="lazy" decoding="async"></div>
+<figcaption class="cap"><b>Fiche appareil</b> · Les combinaisons de porteuses 5G d’un téléphone, extraites automatiquement de sa trace réseau.</figcaption>
+</figure>
+
+<div class="row duo" role="region" aria-label="Autres captures de Mimir, défilement horizontal" tabindex="0">
+<figure class="fig fig--web">
+<div class="web"><div class="bar" aria-hidden="true"><i></i><i></i><i></i></div><img src="images/mimir-tableau-de-bord.webp" alt="Mimir : tableau de bord des indicateurs du parc (constructeurs, VoLTE, appels d’urgence, 5G)" width="1400" height="875" loading="lazy" decoding="async"></div>
+<figcaption class="cap"><b>Tableau de bord</b> · Les indicateurs du parc pour le mois choisi.</figcaption>
+</figure>
+<figure class="fig fig--web">
+<div class="web"><div class="bar" aria-hidden="true"><i></i><i></i><i></i></div><img src="images/mimir-repartition-techno.webp" alt="Mimir : répartition du parc par technologie sur les 12 derniers mois, en barres empilées" width="1400" height="875" loading="lazy" decoding="async"></div>
+<figcaption class="cap"><b>Suivi mensuel</b> · La répartition du parc par technologie sur 12 mois, exportable en PowerPoint.</figcaption>
+</figure>
+</div>
+
+<div class="specs">
+<div class="specs-col">
+<h3 class="lbl">Fonctionnalités</h3>
+<ul class="list">
+<li>Import d’une trace Wireshark par glisser-déposer</li>
+<li>Extraction automatique des capacités radio, de la 2G à la 5G SA</li>
+<li>Fiche par appareil : fonctionnalités, bandes et combinaisons de porteuses</li>
+<li>Suivi du parc et indicateurs mensuels</li>
+<li>Export PowerPoint et Excel</li>
+</ul>
+</div>
+<div class="specs-col">
+<h3 class="lbl">Technique</h3>
+<dl class="meta">
+<dt>Rôle</dt><dd>Seul développeur, de la conception à la mise en production</dd>
+<dt>Contexte</dt><dd>Outil interne d’entreprise</dd>
+<dt>Stack</dt><dd>Python · Django · PostgreSQL · Bootstrap · Chart.js</dd>
+</dl>
+</div>
+</div>
+</div>
+</section>
+
+</div>
+
+<section id="contact" class="contact" aria-labelledby="contact-title">
+<h2 id="contact-title" class="lbl">Contact</h2>
+<a class="contact-mail" href="mailto:yassine.fathi.pro@gmail.com">yassine.fathi.pro@gmail.com</a>
+<p class="contact-links">
+<a href="https://github.com/Yassine92f">GitHub</a>
+<a href="https://www.malt.fr/profile/yassinefathi">Malt</a>
+</p>
+<p class="foot">Yassine Fathi · Les données affichées dans les captures sont fictives.<span class="d-only"> · </span><a href="mentions-legales/">Mentions légales</a></p>
+</section>
+
+</main>
+
+<script src="js/main.js" defer></script>
+</body>
+</html>
